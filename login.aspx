@@ -3,7 +3,7 @@
 <!DOCTYPE html>
 <html>
 <head runat="server">
-    <title>Login</title>
+    <title> Login </title>
 
     <link href="register.css" rel="stylesheet" />
 </head>
